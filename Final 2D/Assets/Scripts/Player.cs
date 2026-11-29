@@ -6,13 +6,55 @@ public class Player : MonoBehaviour
     [SerializeField] private GameObject _kickLeft;
     [SerializeField] private GameObject _kickRight;
     [SerializeField] private GameController _gameController;
+    [SerializeField] private Animator _animator;
+    [SerializeField] private SpriteRenderer _sprinterender;
+    [SerializeField] private Rigidbody2D _rigidbody;
+    [SerializeField] private Collider2D _collider;
+
     // Add member variables to store references to this GameObject's 
     //      Rigidbody, Animator, and SpriteRenderer.
     [SerializeField] private float _speed;
     [SerializeField] private float _jump;
 
     private bool _facingLeft;
-    private bool _isGrounded;
+    private bool _isGrounded = true;
+
+    private void Update(){
+         
+        // Detect for left and right keys 
+         _rigidbody.linearVelocity = new Vector2(
+            Input.GetAxis("Horizontal") * _speed,
+            _rigidbody.linearVelocity.y
+        );
+
+        // Detect input to jump
+        if (Input.GetKey(KeyCode.Space) && _isGrounded)
+        {
+            _isGrounded = false;
+
+            _rigidbody.linearVelocity = new Vector2(
+                _rigidbody.linearVelocity.x,
+                _jump
+            );
+        }
+        
+
+        //set animimation parameters 
+         _animator.SetBool("walking", _rigidbody.linearVelocity.x != 0.0f);
+
+
+        // allows jumping again 
+        if (_rigidbody.linearVelocity.y > 0.0f)
+        {
+            _collider.enabled = false;
+        }
+        else
+        {
+            _collider.enabled = true;
+        }
+
+
+    }
 
     // ------------------------------------------------------------------------
     // Add a built-in UNITY METHOD that runs EVERY FRAME.
