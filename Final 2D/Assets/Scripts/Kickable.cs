@@ -21,6 +21,10 @@ public class Kickable : MonoBehaviour
     // ------------------------------------------------------------------------
     public void Kick(Vector3 force)
     {
+        if (_wasKicked) return;
+        _wasKicked = true;
+        _rigidbody.AddForce((Vector2)force, ForceMode2D.Impulse);
+        _gameController.Kicked();
         // Set the 'was kicked' flag.
 
         // Add the input force to the rigidbody to make the item fly.
