@@ -17,7 +17,7 @@ Yahir:
 
 #### Report 2
 Lapis: 
-Hello Sam, overall the game seems pretty put together and the decoration is pretty unique.  Some areas for improvement would be player feedback for the jump, the movement itself feels nice, but it lacks a visual response. Also when items are kicked they don't disappear, but you can't kick them anymore. Also the bacon hitbox is kind of big, but honestly it was funny so I don't mind. Overall the game is pretty put together and enjoyable.
+- Hello Sam, overall the game seems pretty put together and the decoration is pretty unique.  Some areas for improvement would be player feedback for the jump, the movement itself feels nice, but it lacks a visual response. Also when items are kicked they don't disappear, but you can't kick them anymore. Also the bacon hitbox is kind of big, but honestly it was funny so I don't mind. Overall the game is pretty put together and enjoyable.
 
 ### Milestone 2
 #### Report 1
