@@ -3734,7 +3734,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 19.5
+  m_fontSize: 20.65
   m_fontSizeBase: 20
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -3840,7 +3840,10 @@ MonoBehaviour:
   _checklistParent: {fileID: 10075734}
   _checklistItemPrefab: {fileID: 7511704500021092948, guid: 2658b9d26d4e24db3b924916d234b2e1, type: 3}
   _timerText: {fileID: 597781526}
-  _pointText: {fileID: 0}
+  _pointText: {fileID: 1713026147}
+  _commonPointsText: {fileID: 1379899754}
+  _uncommonPointsText: {fileID: 1713026147}
+  _rarePointsText: {fileID: 1713026147}
 --- !u!1 &623085913
 GameObject:
   m_ObjectHideFlags: 0
@@ -4531,6 +4534,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Kickable
   _rigidbody: {fileID: 633324206}
   _explosionVfxPrefab: {fileID: 0}
+  Rarity: 2
 --- !u!50 &633324206
 Rigidbody2D:
   serializedVersion: 5
@@ -4776,6 +4780,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Kickable
   _rigidbody: {fileID: 672589469}
   _explosionVfxPrefab: {fileID: 0}
+  Rarity: 0
 --- !u!50 &672589469
 Rigidbody2D:
   serializedVersion: 5
@@ -5244,6 +5249,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Kickable
   _rigidbody: {fileID: 950990219}
   _explosionVfxPrefab: {fileID: 0}
+  Rarity: 0
 --- !u!50 &950990219
 Rigidbody2D:
   serializedVersion: 5
@@ -5488,6 +5494,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _gameController: {fileID: 269638587}
+  _commonPointsText: {fileID: 1713026147}
+  _uncommonPointsText: {fileID: 1713026147}
+  _rarePointsText: {fileID: 1713026147}
+  _pointText: {fileID: 1713026147}
 --- !u!1 &1170846432
 GameObject:
   m_ObjectHideFlags: 0
@@ -5572,7 +5582,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 22.4
+  m_fontSize: 23.35
   m_fontSizeBase: 40
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -5709,7 +5719,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 26.45
+  m_fontSize: 27.6
   m_fontSizeBase: 30
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -5934,6 +5944,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Kickable
   _rigidbody: {fileID: 1483781832}
   _explosionVfxPrefab: {fileID: 0}
+  Rarity: 1
 --- !u!1 &1520514211
 GameObject:
   m_ObjectHideFlags: 0
