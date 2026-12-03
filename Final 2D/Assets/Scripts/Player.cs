@@ -10,7 +10,6 @@ public class Player : MonoBehaviour
     [SerializeField] private SpriteRenderer _spriteRenderer;
     [SerializeField] private Rigidbody2D _rigidbody;
     [SerializeField] private Collider2D _collider;
-    [SerializeField] private float _attackCooldown;
 
 
     // Add member variables to store references to this GameObject's 

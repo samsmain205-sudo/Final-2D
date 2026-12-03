@@ -15,12 +15,11 @@ public class ChecklistItemUI : MonoBehaviour
         _requiredItem = itemObject;
 
         _itemImage.sprite = itemObject.GetComponent<SpriteRenderer>().sprite;
-            Debug.Log("Checklist item: " + itemObject.name);
-
 
         // Store the required itemObject in _requiredItem.
 
         // Change our item sprite to the itemObject's SpriteRenderer's sprite.
+
 
     }
 
