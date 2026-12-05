@@ -9,7 +9,6 @@ public class Player : MonoBehaviour
     [SerializeField] private Animator _animator;
     [SerializeField] private SpriteRenderer _spriteRenderer;
     [SerializeField] private Rigidbody2D _rigidbody;
-    [SerializeField] private Collider2D _collider;
 
 
     // Add member variables to store references to this GameObject's 
@@ -19,6 +18,7 @@ public class Player : MonoBehaviour
 
     private bool _facingLeft;
     private bool _isGrounded = true;
+    private bool _jumpInputWasPressed;
     private float _attackTime;
 
 
@@ -30,8 +30,11 @@ public class Player : MonoBehaviour
             _rigidbody.linearVelocity.y
         );
 
-        // Detect input to jump
-        if (Input.GetAxis("Vertical") > 0 && _isGrounded)
+        // Detect a new jump press so holding the key cannot jump again on landing.
+        float verticalInput = Input.GetAxisRaw("Vertical");
+        bool jumpPressed = verticalInput > 0 && !_jumpInputWasPressed;
+        _jumpInputWasPressed = verticalInput > 0;
+        if (jumpPressed && _isGrounded)
         {
             _rigidbody.linearVelocity = new Vector2(
                 _rigidbody.linearVelocity.x,
@@ -60,16 +63,6 @@ public class Player : MonoBehaviour
         // Set animation state params
         _animator.SetBool("walking", _rigidbody.linearVelocity.x != 0.0f);
         _animator.SetBool("jump", _rigidbody.linearVelocity.y != 0.0f);
-
-        if (_rigidbody.linearVelocity.y > 0.0f)
-        {
-            _collider.enabled = false;
-        }
-        else
-        {
-            _collider.enabled = true;
-        }
-
 
     }
 
@@ -110,7 +103,8 @@ public class Player : MonoBehaviour
     private void OnCollisionEnter2D(Collision2D collision)
     {
         string tag = collision.gameObject.tag;
-        if (tag.Equals("Ground") || tag.Equals("Platform"))
+        if ((tag.Equals("Ground") || tag.Equals("Platform")) &&
+            collision.GetContact(0).normal.y > 0.5f)
         {
             _isGrounded = true;
         }
