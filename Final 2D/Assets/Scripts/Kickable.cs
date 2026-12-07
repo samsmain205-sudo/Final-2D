@@ -41,11 +41,11 @@ public class Kickable : MonoBehaviour
     // ------------------------------------------------------------------------
     private void OnCollisionEnter2D(Collision2D collision)
     {
-        if (_wasKicked)
-        {
-            Explode();
-        }
         // If this object was kicked, explode.
+        if (!_wasKicked || collision.gameObject.GetComponentInParent<Player>() != null)
+            return;
+
+        Explode();
     }
 
     // ------------------------------------------------------------------------

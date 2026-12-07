@@ -1190,7 +1190,7 @@ GameObject:
   - component: {fileID: 445433507}
   m_Layer: 0
   m_Name: bacon1 (1)
-  m_TagString: Untagged
+  m_TagString: Platform
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -5775,7 +5775,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 21.35
+  m_fontSize: 22.35
   m_fontSizeBase: 20
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -6733,7 +6733,7 @@ GameObject:
   - component: {fileID: 633324205}
   m_Layer: 0
   m_Name: bacon1
-  m_TagString: Untagged
+  m_TagString: Platform
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -6906,7 +6906,7 @@ GameObject:
   - component: {fileID: 646409203}
   m_Layer: 0
   m_Name: bagel3 (3)
-  m_TagString: Untagged
+  m_TagString: Platform
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -7212,7 +7212,7 @@ GameObject:
   - component: {fileID: 672589468}
   m_Layer: 0
   m_Name: bagel3
-  m_TagString: Untagged
+  m_TagString: Platform
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -7452,7 +7452,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KickAttack
   _lifetime: 0.1
-  _kickAmount: {x: -5, y: 2, z: 0}
+  _kickAmount: {x: -3, y: 2, z: 0}
 --- !u!1 &784075215
 GameObject:
   m_ObjectHideFlags: 0
@@ -7786,7 +7786,7 @@ GameObject:
   - component: {fileID: 878105762}
   m_Layer: 0
   m_Name: bagel3 (2)
-  m_TagString: Untagged
+  m_TagString: Platform
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -8007,7 +8007,7 @@ GameObject:
   - component: {fileID: 950990218}
   m_Layer: 0
   m_Name: beer2_o
-  m_TagString: Untagged
+  m_TagString: Platform
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -8247,7 +8247,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KickAttack
   _lifetime: 0.1
-  _kickAmount: {x: 5, y: 2, z: 0}
+  _kickAmount: {x: 3, y: 2, z: 0}
 --- !u!1 &1060814023
 GameObject:
   m_ObjectHideFlags: 0
@@ -8435,7 +8435,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 23.9
+  m_fontSize: 24.7
   m_fontSizeBase: 40
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -8503,7 +8503,7 @@ GameObject:
   - component: {fileID: 1201918437}
   m_Layer: 0
   m_Name: burger1 (1)
-  m_TagString: Untagged
+  m_TagString: Platform
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -8882,7 +8882,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 28.25
+  m_fontSize: 29.25
   m_fontSizeBase: 30
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -8950,7 +8950,7 @@ GameObject:
   - component: {fileID: 1483781831}
   m_Layer: 0
   m_Name: burger1
-  m_TagString: Untagged
+  m_TagString: Platform
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -10685,7 +10685,7 @@ GameObject:
   - component: {fileID: 1839412994}
   m_Layer: 0
   m_Name: bagel3 (1)
-  m_TagString: Untagged
+  m_TagString: Platform
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
