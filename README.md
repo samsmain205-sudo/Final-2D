@@ -6,7 +6,7 @@
   Another struggle I faced was making sure the checklist worked correctly. I only saw the checkbox rather than both the sprite image and the checkbox. I wanted to make sure my code was running correctly, so I added debug statements so I knew at the very least my Checklist UI code was working and assigning the required items. By adding the debug log under SetItem(), I did see that it was assigning the item objects correctly. It was only after inspecting in Unity that I saw the item and check images were overlapping. So I simply changed their sizes and positioning 
 
 ### Milestone 2
-    One technical problem I faced was fully understanding how the kickable script worked. I initially believed that any kicked item would play the VFX and be destroyed, but by asking for clarification on the class Discord, it became clear what the kickable script's role was. I had to redo my CollisionCollider2D functionality, as I initially wrote that if an item was kicked, Explode(). But through revision, I initially wanted to make an if or else statement. But instead put a condition saying if it wasn't kicked or the collision wasn't the player then the item won't explode. Now it only explodes once the item doesn't meet those conditions. I also wanted to use tags initially, but since I have so many different game objects with different tags, I instead made it so when it GetComponentInParent<Player> wasn't the player does it explode. Finally, kickable now only works when a kick item hits something else; it does explode. 
+One technical problem I faced was fully understanding how the kickable script worked. I initially believed that any kicked item would play the VFX and be destroyed, but by asking for clarification on the class Discord, it became clear what the kickable script's role was. I had to redo my CollisionCollider2D functionality, as I initially wrote that if an item was kicked, Explode(). But through revision, I initially wanted to make an if or else statement. But instead put a condition saying if it wasn't kicked or the collision wasn't the player then the item won't explode. Now it only explodes once the item doesn't meet those conditions. I also wanted to use tags initially, but since I have so many different game objects with different tags, I instead made it so when it GetComponentInParent<Player> wasn't the player does it explode. Finally, kickable now only works when a kick item hits something else; it does explode. 
 
 ## Playtesting Reports
 ### Milestone 1
@@ -21,7 +21,8 @@ Lapis:
 
 ### Milestone 2
 #### Report 1
-TODO.
+Tasha:
+- it looks great!! really loving the environment/layout. I do think that maybe you could make the timer a little longer or move the platforms slightly because I had trouble reaching them in the time limit. Or you could make the jump more powerful! But overall it is awesome.
 
 #### Report 2
 TODO.
